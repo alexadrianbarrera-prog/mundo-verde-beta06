@@ -1659,6 +1659,39 @@ Copy
     font-size: 14px;
 }
 
+/* Crédito del desarrollador (extremo derecho del footer) */
+.footer-natural-copy {
+    position: relative;
+}
+
+.footer-natural-copy .footer-credito {
+    position: absolute;
+    right: 90px; /* deja libre el botón de WhatsApp */
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: .85em;
+    white-space: nowrap;
+}
+
+.footer-natural-copy .footer-credito a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-natural-copy .footer-credito a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer-natural-copy .footer-credito {
+        position: static;
+        display: block;
+        transform: none;
+        margin-top: 6px;
+    }
+}
+
 /*===============================
 Responsive para FOOTER
 ================================*/
